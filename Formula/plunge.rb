@@ -1,8 +1,8 @@
 class Plunge < Formula
   desc "Fast computer use for macOS through the accessibility tree, as an MCP server"
   homepage "https://github.com/taeskim-42/plunge"
-  url "https://github.com/taeskim-42/plunge/releases/download/v0.1.3/plunge-macos-universal.tar.gz"
-  sha256 "2eb4a12df42c5a3ce918242d59f64c787405745fbb77345aa267ba0458d69ae9"
+  url "https://github.com/taeskim-42/plunge/releases/download/v0.1.4/plunge-macos-universal.tar.gz"
+  sha256 "17f9c351d3165222c36da92ec914e9794cdb1ef8d93da105921ad76174d9cc79"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on macos: :sonoma
